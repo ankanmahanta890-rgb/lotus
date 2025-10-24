@@ -1,0 +1,22 @@
+{
+	"name": "Lotus Mineral Water",
+	"short_name": "Lotus",
+	"description": "Lotus — pure spring mineral water. Order, learn, and stay hydrated.",
+	"start_url": ".",
+	"display": "standalone",
+	"background_color": "#ffffff",
+	"theme_color": "#0b8a6b",
+	"orientation": "any",
+	"icons": [
+		{
+			"src": "lotus_logo.jpg",
+			"sizes": "192x192",
+			"type": "image/jpeg"
+		},
+		{
+			"src": "lotus_logo.jpg",
+			"sizes": "512x512",
+			"type": "image/jpeg"
+		}
+	]
+}

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+	<title>Lotus — Pure Spring Mineral Water</title>
+	<meta name="description" content="Lotus Mineral Water — sustainably sourced, naturally filtered, bottled with care. Order, learn, and stay hydrated.">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+	<link rel="manifest" href="manifest.json">
+	<meta name="theme-color" content="#0A6847">
+
+	<link rel="icon" href="lotus_logo.jpg" sizes="any">
+
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<img src="lotus_logo.jpg" alt="Lotus logo" class="logo">
+				<span class="brand-name">Lotus</span>
+			</div>
+			<nav class="nav" aria-label="Primary">
+				<a class="nav-link" href="#features">Features</a>
+				<a class="nav-link" href="#products">Products</a>
+				<a class="nav-link" href="#about">About</a>
+				<a class="nav-link" href="#contact">Contact</a>
+			</nav>
+			<button id="mobile-menu-button" class="mobile-menu-btn" aria-label="Open menu">☰</button>
+		</div>
+		<div id="mobile-menu" class="mobile-menu hidden">
+			<a class="nav-link" href="#features">Features</a>
+			<a class="nav-link" href="#products">Products</a>
+			<a class="nav-link" href="#about">About</a>
+			<a class="nav-link" href="#contact">Contact</a>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-grid">
+				<div class="hero-text">
+					<h1>Pure. Sustainable. Refreshing.</h1>
+					<p>Discover the crisp, clean taste of Lotus spring water. Sourced from protected springs and bottled with care for you and the planet.</p>
+					<div class="hero-actions">
+						<a href="#products" class="btn btn-primary">Shop Our Water</a>
+						<a href="#about" class="btn btn-ghost">Our Mission</a>
+					</div>
+					<ul class="quick-features">
+						<li>✓ ISO-Tested Purity</li>
+						<li>✓ Sustainable Packaging</li>
+						<li>✓ Local Sourcing</li>
+					</ul>
+				</div>
+				<div class="hero-image">
+					<img src="bottle.png" alt="Lotus Mineral Water bottle mockup">
+				</div>
+			</div>
+		</section>
+
+		<section id="features" class="cards-section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Naturally Better</h2>
+					<p>From the source to your hands, every step is guided by quality.</p>
+				</div>
+				<div class="card-grid">
+					<article class="card reveal">
+						<div class="card-icon">💧</div>
+						<h3>Refreshing Taste</h3>
+						<p>Natural minerals and a crisp finish—perfect for everyday hydration.</p>
+					</article>
+					<article class="card reveal">
+						<div class="card-icon">♻️</div>
+						<h3>Sustainability</h3>
+						<p>Recyclable packaging and low-emission delivery options.</p>
+					</article>
+					<article class="card reveal">
+						<div class="card-icon">🤝</div>
+						<h3>Community</h3>
+						<p>Local sourcing supports small communities and fair wages.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="products" class="products-section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Our Products</h2>
+					<p>Perfect for on-the-go or at-home hydration. Available in still and sparkling.</p>
+				</div>
+				<div class="product-grid">
+					<article class="product-card reveal">
+						<div class="product-image">
+							<img src="https://placehold.co/300x400/F1FBF7/0A6847?text=500ml" alt="500ml bottle">
+						</div>
+						<h3>Lotus 500ml</h3>
+						<p>Ideal for your gym bag or commute.</p>
+					</article>
+					<article class="product-card reveal">
+						<div class="product-image">
+							<img src="https://placehold.co/300x400/F1FBF7/0A6847?text=1L" alt="1L bottle">
+						</div>
+						<h3>Lotus 1L</h3>
+						<p>The perfect size for your desk or dinner table.</p>
+					</article>
+					<article class="product-card reveal">
+						<div class="product-image">
+							<img src="https://placehold.co/300x400/F1FBF7/0A6847?text=1.5L" alt="1.5L bottle">
+						</div>
+						<h3>Lotus 1.5L</h3>
+						<p>All-day hydration for you and your family.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about-section">
+			<div class="container about-grid">
+				<div class="about-image reveal">
+					<img src="lotus_logo.jpg" alt="Lotus logo">
+				</div>
+				<div class="about-text reveal">
+					<h2>Why Lotus?</h2>
+					<p>Lotus water is sourced from protected springs, naturally filtered through rock strata, and tested at every stage. We follow sustainable bottling and distribution practices to reduce our environmental impact and support our local community.</p>
+					<ul class="benefits">
+						<li>ISO-tested for purity and quality</li>
+						<li>Bottled in 100% recyclable materials</li>
+						<li>Committed to local sourcing & fair pay</li>
+						<li>Carbon-aware distribution</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="contact-section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Get in touch</h2>
+					<p>Have a question about our products or distribution? We'd love to hear from you.</p>
+				</div>
+				<form id="contact-form" class="contact-form">
+					<div class="form-group">
+						<label for="name">Name</label>
+						<input id="name" type="text" name="name" required>
+					</div>
+					<div class="form-group">
+						<label for="email">Email</label>
+						<input id="email" type="email" name="email" required>
+					</div>
+					<div class="form-group">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="4" required></textarea>
+					</div>
+					<div class="form-actions">
+						<button class="btn btn-primary" type="submit">Send Message</button>
+						<span id="form-status" class="form-status" aria-live="polite"></span>
+					</div>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div class="brand small">
+				<img src="lotus_logo.jpg" alt="Lotus logo" class="logo">
+				<span class="brand-name">Lotus</span>
+			</div>
+			<p class="copyright">© <span id="current-year"></span> Lotus Mineral Water — All rights reserved.</p>
+			<div class="footer-links">
+				<a href="privacy.html">Privacy Policy</a>
+				<a href="terms.html">Terms of Service</a>
+			</div>
+		</div>
+	</footer>
+
+	<div id="install-prompt" class="install-popup" role="dialog" aria-hidden="true">
+		<div class="install-card">
+			<img src="lotus_logo.jpg" alt="Lotus icon" class="install-icon">
+			<div>
+				<h3>Install Lotus</h3>
+				<p>Install the Lotus web app for quick access and easier ordering.</p>
+				<div class="install-actions">
+					<button id="install-button" class="btn btn-primary">Install</button>
+					<button id="dismiss-button" class="btn btn-ghost">Maybe later</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js" defer></script>
+</body>
+</html>
